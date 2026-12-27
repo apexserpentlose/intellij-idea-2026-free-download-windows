@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="IntelliJ IDEA 2026 logo" width="96"></p>
 <h1 align="center">IntelliJ IDEA 2026</h1>
 <p align="center">JetBrains' Java and Kotlin IDE for Windows, built on one unified installer with the core features free</p>
+<p align="center"><b>IntelliJ IDEA 2026 2026.3.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -118,6 +119,14 @@ The installer does, and the IDE starts without a network connection. Dependency 
 JetBrains publishes the Java and Kotlin intelligence as an extension for Cursor and VS Code, announced with 2026.3. It is a separate download from the desktop IDE.
 
 </details>
+
+<details>
+<summary>Where can I download IntelliJ IDEA 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the IntelliJ IDEA 2026 2026.3.2 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: intellij idea 2026 free download, intellij idea 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
