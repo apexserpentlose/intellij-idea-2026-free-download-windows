@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_intellij-idea-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 IntelliJ IDEA 2026 is JetBrains' Java and Kotlin IDE. The 2026.3.2 build (263.9005.84) came out on 17 December 2026, and it is the unified distribution: separate Community Edition and Ultimate downloads are gone, one installer replaces them, the Java and Kotlin features that used to ship in Community are free, and an Ultimate subscription unlocks the framework support, database tools and AI features inside the same window. The download includes 30 days of Ultimate.
@@ -27,7 +27,7 @@ Underneath it is still the familiar window: project tree on the left, editor in 
 ![IntelliJ IDEA showing the Structure view for a Spring service class with its methods, beans and endpoint mappings](screenshots/intellij-idea-2026-2.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_intellij-idea-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -143,7 +143,7 @@ Use the download button on this page — it opens the IntelliJ IDEA 2026 2026.3.
 Independent build. This Windows package was assembled by independent maintainers and is not an official JetBrains release. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_intellij-idea-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
