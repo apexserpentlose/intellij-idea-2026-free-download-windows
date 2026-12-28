@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="IntelliJ IDEA 2026 logo" width="96"></p>
 <h1 align="center">IntelliJ IDEA 2026</h1>
 <p align="center">JetBrains' Java and Kotlin IDE for Windows, built on one unified installer with the core features free</p>
-<p align="center"><b>IntelliJ IDEA 2026 2026.3.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>IntelliJ IDEA 2026 2026.3.2 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2026.3.2-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,15 +22,16 @@ Underneath it is still the familiar window: project tree on the left, editor in 
 
 ## Screenshots
 
-![IntelliJ IDEA 2026.3 main window with the new UI, an Agent Sessions panel and a Java project open in the editor](screenshots/intellij_idea_main_window.png)
+![IntelliJ IDEA 2026.3 main window with the new UI, an Agent Sessions panel and a Java project open in the editor](screenshots/intellij-idea-2026-1.png)
 
-![IntelliJ IDEA showing the Structure view for a Spring service class with its methods, beans and endpoint mappings](screenshots/intellij_idea_structure_view.png)
+![IntelliJ IDEA showing the Structure view for a Spring service class with its methods, beans and endpoint mappings](screenshots/intellij-idea-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - Java and Kotlin editing with completion, inspections, refactoring, structural search, inlay hints and intention actions on Alt+Enter. Navigation goes to declarations, usages, implementations and Spring beans.
 - JetBrains Air keeps a list of agent sessions beside the editor, so you can watch what an assistant is doing on one branch while reading code in the main window. The 2026.3 UI opens it from the main toolbar.
@@ -41,7 +44,14 @@ Underneath it is still the familiar window: project tree on the left, editor in 
 - Terminal, build and run output, problems view, version control log and an HTTP client all live on the same frame and can be split or moved.
 - The JetBrains Marketplace is inside the settings window, with dark and light themes, a Vim emulation plugin, and language plugins for Python, Go, Rust and PHP.
 
-## How it works
+## What's new in 2026.3.2
+
+- **Java and Kotlin editing**
+- **JetBrains Air**
+- **Debugger improvements**
+- **Build tools and SDKs**
+
+## How to install
 
 1. Press the download button on this page and save the .exe installer for Windows from the landing page. A .zip archive is also published for an unpacked install.
 2. Run the installer and choose the install folder, whether to add desktop and context menu entries, and which file associations to take. Setup does not ask for a JDK.
@@ -135,6 +145,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: intellij idea 2026 · intellij idea 2026 free download · intellij idea 2026 full version · intellij idea 2026 offline installer · intellij idea 2026 windows 11 · intellij idea 2026 windows 10 · intellij idea 2026 setup · intellij idea 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
