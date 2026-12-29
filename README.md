@@ -32,7 +32,6 @@ Underneath it is still the familiar window: project tree on the left, editor in 
 
 ## Features
 
-
 - Java and Kotlin editing with completion, inspections, refactoring, structural search, inlay hints and intention actions on Alt+Enter. Navigation goes to declarations, usages, implementations and Spring beans.
 - JetBrains Air keeps a list of agent sessions beside the editor, so you can watch what an assistant is doing on one branch while reading code in the main window. The 2026.3 UI opens it from the main toolbar.
 - Debugging additions in 2026.3: an ij-debugger agent skill, a Hibernate debugger that shows generated SQL and entity state, Spring Security diagnostics in HTTP responses, and Spring cache inspection in the Spring debugger.
@@ -137,7 +136,6 @@ Use the download button on this page — it opens the IntelliJ IDEA 2026 2026.3.
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official JetBrains release. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -145,9 +143,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_intellij-idea-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: intellij idea 2026 · intellij idea 2026 free download · intellij idea 2026 full version · intellij idea 2026 offline installer · intellij idea 2026 windows 11 · intellij idea 2026 windows 10 · intellij idea 2026 setup · intellij idea 2026 x64*
 
 ## Credits
 
