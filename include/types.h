@@ -11,5 +11,3 @@ void pl_cleanup(void);
 const char *pl_version(void);
 
 #endif
-
-/* build 226b7c9836 */

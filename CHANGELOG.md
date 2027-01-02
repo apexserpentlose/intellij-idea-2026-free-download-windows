@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026.3.2
+## 1.10.1
 
 - refreshed build scripts
 - docs cleanup

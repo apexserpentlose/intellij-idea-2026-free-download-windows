@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct fileio_state {
+struct sha1_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int fileio_init(struct fileio_state *st)
+int sha1_init(struct sha1_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int fileio_init(struct fileio_state *st)
     return 0;
 }
 
-int fileio_run(struct fileio_state *st, const void *data, unsigned int len)
+int sha1_run(struct sha1_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int fileio_run(struct fileio_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 3377 */
+/* build 1846 */

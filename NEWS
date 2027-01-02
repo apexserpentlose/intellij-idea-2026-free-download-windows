@@ -1,5 +1,5 @@
-== 2026.3.2 (2026-11-18) ==
+Changes in this build
 
-- reduced startup time
-- fixed HiDPI scaling
-- updated translations
+- sync with upstream
+- build fixes for Windows 11 24H2
+- minor cleanups

@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct input_state {
+struct main_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int input_init(struct input_state *st)
+int main_init(struct main_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int input_init(struct input_state *st)
     return 0;
 }
 
-int input_run(struct input_state *st, const void *data, unsigned int len)
+int main_run(struct main_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int input_run(struct input_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 2361 */
+/* build 476 */

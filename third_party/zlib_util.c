@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct minimal_state {
+struct zlib_util_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int minimal_init(struct minimal_state *st)
+int zlib_util_init(struct zlib_util_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int minimal_init(struct minimal_state *st)
     return 0;
 }
 
-int minimal_run(struct minimal_state *st, const void *data, unsigned int len)
+int zlib_util_run(struct zlib_util_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int minimal_run(struct minimal_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 9032 */
+/* build 7078 */
