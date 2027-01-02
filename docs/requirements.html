@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>System requirements for Stable Diffusion WebUI 2026</title>
+<meta name="description" content="Supported Windows versions, CPU, memory and disk space for Stable Diffusion WebUI 2026 1.10.1.">
+<link rel="canonical" href="https://apexserpentlose.github.io/stable-diffusion-webui-2026-windows/requirements.html">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2933;background:#f7f9fb}
+.paper{max-width:47rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;padding:1rem 0;border-bottom:1px solid #d9e2ea;font-size:.94rem}
+nav a{color:#0656a3}
+main{padding:1.6rem 0 2.4rem}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:.2rem 0 1rem}
+h2{font-size:1.32rem;margin:1.7rem 0 .5rem}
+a{color:#0656a3;text-decoration:underline;text-underline-offset:.15em}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+th,td{border:1px solid #d9e2ea;padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#eef3f8}
+code{background:#eef3f8;padding:.1em .3em;border-radius:3px;font-size:.9em}
+.btn{display:inline-block;background:#0b62d6;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600;margin:.4rem 0}
+footer{border-top:1px solid #d9e2ea;padding:1rem 0 2.2rem;font-size:.88rem;color:#51606f}
+.lead{font-size:1.06rem}
+ul.guides{padding-left:1.1rem}
+ul.guides li{margin:.45rem 0}
+</style>
+</head>
+<body>
+<div class="paper">
+<nav><a href="index.html"><strong>Stable Guide</strong></a><a href="https://github.com/apexserpentlose/stable-diffusion-webui-2026-windows">View on GitHub</a></nav>
+<main>
+<h1>System requirements for Stable Diffusion WebUI 2026</h1>
+<p class="lead">Supported and recommended configurations for Stable Diffusion WebUI 2026 on Windows.</p>
+<table><thead><tr><th>Component</th><th>Supported</th><th>Preferred</th></tr></thead><tbody><tr><td>GPU</td><td>NVIDIA card with CUDA support; 4 GB VRAM is the documented working minimum, with 2 GB reported by users on older cards. AMD works through unofficial forks, Intel and Apple silicon need extra setup</td><td>NVIDIA RTX 3060 12 GB or newer, or any 8 GB+ card, with the current NVIDIA driver</td></tr><tr><td>Operating System</td><td>Windows 10 or Windows 11, 64-bit; the release package and webui-user.bat target Windows</td><td>Windows 11 x64 with a current NVIDIA driver</td></tr><tr><td>Memory (RAM)</td><td>8 GB is the usual floor for SD 1.5 at 512x512; SDXL and SD 3 checkpoints want more shared memory</td><td>16 GB or more when running SDXL or SD 3</td></tr><tr><td>Disk Space</td><td>About 10 GB for the repository, the bundled Python environment and the PyTorch wheels, plus 2 to 7 GB per checkpoint</td><td>SSD with 60 GB free if you keep several checkpoints and LoRAs</td></tr><tr><td>Python</td><td>Python 3.10.6 from python.org, installed with Add Python to PATH; newer Python builds do not match the pinned torch version</td><td>Python 3.10.6 exactly, as the install guide says</td></tr><tr><td>Git</td><td>Git for Windows, used to clone the repository and pull updates later</td><td>Current Git for Windows</td></tr><tr><td>Visual C++ runtime</td><td>The release package ships its own Python, but the bundled torch wheels still call the Microsoft Visual C++ 2015-2022 Redistributable</td><td>VC++ 2015-2022 x64 Redistributable installed</td></tr><tr><td>Models</td><td>No checkpoint ships with the program. A .safetensors or .ckpt file has to be placed in models/Stable-diffusion</td><td>SDXL base 1.0, an SD 1.5 derived checkpoint, or SD 3 medium; all load the same way</td></tr><tr><td>Browser</td><td>Chrome, Edge or Firefox for the Gradio interface at http://127.0.0.1:7860</td><td>Any current browser; the interface also opens on a phone on the same network</td></tr><tr><td>Network</td><td>Needed once during install to pull pip packages, PyTorch wheels and bundled extensions; a checkpoint download also needs it</td><td>A stable connection for the first launch; generation itself runs offline</td></tr></tbody></table>
+<h2>Notes</h2>
+<ul>
+<li>Install on a 64-bit (x64) edition of Windows 10 or Windows 11.</li><li>Keep at least a few GB of free disk space for installation and working files.</li><li>Reboot after installing system-wide components if the installer asks for it.</li>
+</ul>
+<p>Back to <a href="install.html">installation guide</a> · <a href="index.html">all guides</a></p>
+</main>
+<footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/apexserpentlose/stable-diffusion-webui-2026-windows">Repository</a> · <a href="index.html">Home</a></footer>
+</div>
+</body>
+</html>
