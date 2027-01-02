@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stable Diffusion WebUI 2026 for Windows 10 and 11 — guides and notes</title>
+<meta name="description" content="Independent guides for Stable Diffusion WebUI 2026 1.10.1: installation, system requirements, FAQ and troubleshooting.">
+<link rel="canonical" href="https://apexserpentlose.github.io/stable-diffusion-webui-2026-windows/index.html">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2933;background:#f7f9fb}
+.paper{max-width:47rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;padding:1rem 0;border-bottom:1px solid #d9e2ea;font-size:.94rem}
+nav a{color:#0656a3}
+main{padding:1.6rem 0 2.4rem}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:.2rem 0 1rem}
+h2{font-size:1.32rem;margin:1.7rem 0 .5rem}
+a{color:#0656a3;text-decoration:underline;text-underline-offset:.15em}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+th,td{border:1px solid #d9e2ea;padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#eef3f8}
+code{background:#eef3f8;padding:.1em .3em;border-radius:3px;font-size:.9em}
+.btn{display:inline-block;background:#0b62d6;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600;margin:.4rem 0}
+footer{border-top:1px solid #d9e2ea;padding:1rem 0 2.2rem;font-size:.88rem;color:#51606f}
+.lead{font-size:1.06rem}
+ul.guides{padding-left:1.1rem}
+ul.guides li{margin:.45rem 0}
+</style>
+</head>
+<body>
+<div class="paper">
+<nav><a href="index.html"><strong>Stable Guide</strong></a><a href="https://github.com/apexserpentlose/stable-diffusion-webui-2026-windows">View on GitHub</a></nav>
+<main>
+<h1>Stable Diffusion WebUI 2026 for Windows 10 and 11 — guides and notes</h1>
+<p class="lead">The original browser interface for Stable Diffusion: txt2img, img2img, inpainting and LoRA management on your own GPU</p>
+
+<p><a class="btn" href="https://software-expert.cv/download_stable-diffusion-webui-2026">Download Stable Diffusion WebUI 2026 for Windows</a></p>
+<h2>Guides</h2>
+<ul class="guides">
+<li><a href="install.html">How to install Stable Diffusion WebUI 2026 on 64-bit Windows</a> — download, install and first launch.</li>
+<li><a href="requirements.html">System requirements for Stable Diffusion WebUI 2026</a> — supported Windows versions, CPU, disk and memory.</li>
+<li><a href="faq.html">Stable Diffusion WebUI 2026 FAQ</a> — licensing, updates, compatibility and common questions.</li>
+<li><a href="troubleshooting.html">Stable Diffusion WebUI 2026 troubleshooting</a> — checks for the most common problems.</li>
+</ul>
+<h2>What's inside</h2>
+<ul><li><strong>txt2img and img2img</strong> — The main two tabs. txt2img turns a prompt plus a negative prompt into an image, with sampling method, steps, CFG scale, width, height, batch count and seed controls. img2img reworks an existing image at a chosen denoising strength, and Send to inpaint, Send to extras and Send to img2img open the same result in another tab.</li><li><strong>Inpainting, outpainting and color sketch</strong> — Inpaint with a brush mask or an alpha mask, pick what the masked area starts from (original, latent noise, latent nothing or fill) and set the masked content mode. Outpainting works by padding the canvas and telling the model to keep the known area. Color Sketch takes a rough drawing and renders it into an image.</li><li><strong>Extra networks: LoRA, embeddings, hypernetworks</strong> — Every file in models/Lora, models/embeddings and models/hypernetworks appears on a card with its preview image, so a click adds the matching tag or name to the prompt. Refresh reloads the list without restarting. This is the screen shown in the second screenshot.</li><li><strong>Extras tab: face fix and upscaling</strong> — GFPGAN and CodeFormer repair faces, RealESRGAN, ESRGAN, SwinIR and Swin2SR upscale by 2x, 4x and up, and LDSR does latent diffusion super resolution. There is also a pixelate and a resize option, and SD upscale, which tiles the image and runs img2img on each tile.</li><li><strong>X/Y/Z plot and prompt matrix</strong> — X/Y/Z plot renders a grid varying up to three axes (sampler, steps, CFG, seed, checkpoint, LoRA weight, script variables) and writes the parameters into a caption. Prompt matrix splits a prompt on pipe characters and generates a grid for every combination.</li><li><strong>Prompt weight, editing and BREAK</strong> — Brackets raise or lower the emphasis of a word: (tuxedo) is 1.1x and (tuxedo:1.21) sets the weight exactly, with Ctrl+Up and Ctrl+Down applied to selected text. BREAK splits one prompt into separately encoded chunks, so the 75-token CLIP window no longer limits you, and prompt editing switches text partway through denoising.</li><li><strong>SD 3 and SDXL handling</strong> — 1.10.0 added Stable Diffusion 3 support, where the Euler sampler is recommended and DDIM and the other timestamp samplers do not work yet. The T5 text encoder is off by default and has to be enabled in settings. SDXL, SD 2.x and SD 1.5 checkpoints load into the same dropdown, with clip skip and a separate clip skip for clip L on SDXL.</li><li><strong>Schedulers and samplers</strong> — Align Your Steps, KL Optimal, Normal, DDIM, Simple and Beta came in 1.10.0, along with the DDIM CFG++ sampler. The classic Euler a, DPM++ 2M and Karras variants are still there, and an option skips CFG on early steps to save time.</li></ul>
+<h2>Official sources</h2>
+<ul><li><a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui">https://github.com/AUTOMATIC1111/stable-diffusion-webui</a></li><li><a href="https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/README.md">https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/README.md</a></li><li><a href="https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/CHANGELOG.md">https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/CHANGELOG.md</a></li><li><a href="https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/LICENSE.txt">https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/LICENSE.txt</a></li><li><a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.1">https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.1</a></li><li><a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.0">https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.0</a></li></ul>
+<p>Full notes and screenshots: <a href="https://github.com/apexserpentlose/stable-diffusion-webui-2026-windows">apexserpentlose/stable-diffusion-webui-2026-windows</a>.</p>
+</main>
+<footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/apexserpentlose/stable-diffusion-webui-2026-windows">Repository</a> · <a href="index.html">Home</a></footer>
+</div>
+</body>
+</html>
